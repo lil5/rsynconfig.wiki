@@ -1,5 +1,7 @@
 # The rsynconfig config file
 
+## Options
+
 |name|type(s)|default|description|example value (.toml)|
 |----|-------|-------|-----------|-------------|
 |`name`|`String`||name of destination in destinations array|`[[destinations]]` `name = 'test'`|
