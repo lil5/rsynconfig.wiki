@@ -1,4 +1,4 @@
-# Options
+# The rsynconfig config file
 
 |name|type(s)|default|description|example value (.toml)|
 |----|-------|-------|-----------|-------------|
