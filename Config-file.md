@@ -17,3 +17,4 @@
 |`include`|`String` or `Array`||exclude files _Warning!_ does not re-include excluded, use filter|`include = ['.rsync-filter']`|
 |`filter`|`Boolean`|`true`|searches for `.rsync-filter` files|`exclude = ['.rsync-filter']`|
 |`dry`|`Boolean`|`false`|rsync flags|`flags = 'au'`|
+|`chown`|`String`||permission of the files in the transfer|`flags = '+x'`|
